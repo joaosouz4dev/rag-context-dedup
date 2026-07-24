@@ -1,0 +1,31 @@
+{
+  "name": "rag-context-dedup",
+  "version": "1.0.0",
+  "description": "Deduplicador de contexto para RAG: corta o trecho repetido em cascata, funde janelas sobrepostas e protege a excecao que parece copia.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "demo": "node examples/demo.js"
+  },
+  "keywords": [
+    "rag",
+    "deduplication",
+    "context",
+    "retrieval",
+    "jaccard",
+    "shingles",
+    "llm"
+  ],
+  "author": "João Victor Souza",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
